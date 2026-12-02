@@ -21,4 +21,9 @@ public class EvaluationNullObject implements Evaluation {
     public String getComment() {
         return "Not yet evaluated!";
     }
+
+    @Override
+    public String toString(){
+        return "Not Evaluated!";
+    }
 }

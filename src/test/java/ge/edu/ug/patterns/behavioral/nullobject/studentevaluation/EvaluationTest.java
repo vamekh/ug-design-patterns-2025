@@ -2,6 +2,7 @@ package ge.edu.ug.patterns.behavioral.nullobject.studentevaluation;
 
 import org.junit.jupiter.api.Test;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -46,5 +47,16 @@ class EvaluationTest {
         assertSame(EvaluationNullObject.getInstance(), notEvaluated.getEvaluation());
         assertEquals("Not yet evaluated!", notEvaluated.getEvaluation().getComment());
         assertEquals(0, notEvaluated.getEvaluation().getEvaluation());
+    }
+
+    @Test
+    void testNull(){
+        List<Evaluation> evaluations = new ArrayList<>();
+        evaluations.add(new EvaluationWithComment(25, "Good Job!"));
+        evaluations.add(EvaluationNullObject.getInstance());
+
+        for (Evaluation evaluation : evaluations) {
+            System.out.println(evaluation);
+        }
     }
 }

@@ -18,4 +18,9 @@ public class EvaluationWithComment implements Evaluation {
     public String getComment() {
         return comment;
     }
+
+    @Override
+    public String toString(){
+        return evaluation + " ქულა. " + (comment == null ? "" : comment);
+    }
 }
